@@ -4,5 +4,4 @@ pull_request_rules:
       - base=main
     actions:
       merge:
-        method: not_a_valid_method
-    bogus_key: 1
+        method: merge
